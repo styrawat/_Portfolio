@@ -14,8 +14,8 @@ export default function Experience() {
           <MagicCard className={styles.experienceCard}>
             <div className={styles.cardHeader}>
               <div>
-                <h3 className={styles.jobTitle}>Member of Technical Staff (Intern)</h3>
-                <h4 className={styles.company}>42Gears Mobility Systems — Apple Development Team</h4>
+                <h3 className={styles.jobTitle}>Member of Technical Staff - Intern</h3>
+                <h4 className={styles.company}>42Gears Mobility Systems</h4>
               </div>
               <div className={styles.duration}>Jan 2026 — Present</div>
             </div>

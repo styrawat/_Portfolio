@@ -31,7 +31,7 @@ export default function Projects() {
     <section id="projects" className={styles.projectsSection}>
       <div className={styles.contentWrapper}>
         <div className={styles.header}>
-          <h2 className="heading-md">Some Things I&#39;ve Built</h2>
+          <h2 className="heading-md">Projects</h2>
           <div className={styles.line}></div>
         </div>
 
