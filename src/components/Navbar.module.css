@@ -1,0 +1,54 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 5%;
+  z-index: 1000;
+  background: transparent;
+  transition: background-color 0.4s ease, backdrop-filter 0.4s ease;
+}
+
+.logo a {
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: -1px;
+  background: var(--primary-glow);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: white;
+  text-decoration: none; /* Removing anchor underline */
+  transition: opacity 0.3s;
+}
+
+.logo a:hover {
+  opacity: 0.8;
+}
+
+.navLinks {
+  display: flex;
+  gap: 2rem;
+}
+
+.navLinks a {
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+  color: white; /* Changed to white for better base visibility */
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.navLinks a:hover {
+  color: var(--accent-blue); /* Clear color shift on hover */
+}
+
+@media (max-width: 768px) {
+  .navLinks {
+    display: none; /* Hide for mobile initially, can add hamburger later if needed */
+  }
+}

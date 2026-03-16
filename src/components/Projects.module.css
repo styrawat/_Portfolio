@@ -1,0 +1,117 @@
+.projectsSection {
+  padding: 100px 5%;
+  min-height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.contentWrapper {
+  max-width: 1000px;
+  width: 100%;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 50px;
+}
+
+
+
+.line {
+  flex: 1;
+  height: 1px;
+  background-color: var(--glass-border);
+  margin-left: 20px;
+  max-width: 300px;
+}
+
+.projectsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.projectCard {
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+}
+
+.projectCard:hover {
+  transform: translateY(-8px);
+}
+
+.cardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  position: relative;
+  z-index: 1;
+}
+
+.folderIcon svg {
+  width: 40px;
+  height: 40px;
+  stroke: var(--accent-blue);
+}
+
+.links a {
+  padding: 10px;
+}
+
+.links svg {
+  width: 20px;
+  height: 20px;
+  stroke: var(--text-subtle);
+  transition: stroke 0.3s ease;
+}
+
+.links a:hover svg {
+  stroke: var(--accent-blue);
+}
+
+.projectTitle {
+  font-size: 1.35rem;
+  margin-bottom: 15px;
+  color: #fff;
+  transition: color 0.3s ease;
+  position: relative;
+  z-index: 1;
+}
+
+.projectTitle a:hover {
+  color: var(--accent-blue);
+}
+
+.projectDescription {
+  color: var(--text-subtle);
+  font-size: 1rem;
+  line-height: 1.6;
+  flex-grow: 1;
+  margin-bottom: 20px;
+  position: relative;
+  z-index: 1;
+}
+
+.techList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  list-style: none;
+  padding: 0;
+  margin-top: auto;
+  position: relative;
+  z-index: 1;
+}
+
+.techList li {
+  font-family: var(--font-geist-mono), monospace;
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.5);
+}
