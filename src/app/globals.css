@@ -1,4 +1,17 @@
 :root {
+  color-scheme: dark;
+  --page-glow: #111829;
+  --nav-bg: #080b13ef;
+  --menu-bg: #0d1320;
+  --control-border: #ffffff40;
+  --on-accent: #081327;
+  --accent-hover: #bbdaff;
+  --hero-base: #080b13;
+  --hero-warm: #6c301e;
+  --hero-cool: #16467a;
+  --warm-light: #f45c193d;
+  --cool-light: #0065ed55;
+  --portrait-filter: brightness(.88) contrast(1.08);
   --background: #000000;
   --foreground: #ffffff;
   --primary-glow: radial-gradient(rgba(1, 65, 255, 0.4), rgba(1, 65, 255, 0));
@@ -13,12 +26,34 @@
   --accent-purple: #8A2BE2;
 }
 
+:root[data-theme="light"] {
+  color-scheme: light;
+  --background: #f6f8fc;
+  --page-glow: #e7effc;
+  --foreground: #101e35;
+  --text-subtle: #354761;
+  --accent-blue: #114fac;
+  --on-accent: white;
+  --accent-hover: #103f87;
+  --glass-bg: #ffffffdb;
+  --glass-border: #16346529;
+  --nav-bg: #f8fbfff2;
+  --menu-bg: #f8fbff;
+  --control-border: #19355866;
+  --hero-base: #f6f8fc;
+  --hero-warm: #ffd8ba;
+  --hero-cool: #b2d4ff;
+  --warm-light: #f6802712;
+  --cool-light: #147dff12;
+  --portrait-filter: none;
+}
+
 html,
 body {
   max-width: 100vw;
   overflow-x: hidden;
   background-color: var(--background);
-  background-image: radial-gradient(circle at 50% 0%, #111829 0%, #000000 70%);
+  background-image: radial-gradient(circle at 50% 0%, var(--page-glow) 0%, var(--background) 70%);
   background-attachment: fixed;
   color: var(--foreground);
   font-family: var(--font-outfit), sans-serif;
@@ -47,8 +82,8 @@ a {
 }
 
 .glass-panel:hover {
-  border-color: rgba(255, 255, 255, 0.2);
-  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6), 0 0 30px rgba(255, 255, 255, 0.05);
+  border-color: var(--control-border);
+  box-shadow: 0 15px 40px color-mix(in srgb, var(--foreground) 8%, transparent), 0 0 30px rgba(255, 255, 255, 0.05);
 }
 
 .glass-nav {

@@ -63,7 +63,7 @@
 .projectTitle {
   font-size: 1.35rem;
   margin-bottom: 15px;
-  color: #fff;
+  color: var(--foreground);
   transition: color 0.3s ease;
   position: relative;
   z-index: 1;

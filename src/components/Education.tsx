@@ -12,6 +12,23 @@ const education = [
   },
 ];
 
+const certifications = [
+  {
+    course: "Cloud Computing",
+    award: "Elite Gold",
+    result: "91% · Top 1% of 23,872 certified learners",
+    date: "April 2024",
+    media: "1211816792",
+  },
+  {
+    course: "Foundation of Cloud IoT Edge ML",
+    award: "Elite Silver",
+    result: "84% · 7,371 certified learners",
+    date: "April 2025",
+    media: "1212174006",
+  },
+];
+
 const achievements = [
   {
     text: "Solved 1,050+ algorithm problems across LeetCode, GeeksforGeeks, CodeStudio and Codeforces.",
@@ -59,6 +76,24 @@ export default function Education() {
             <div className={styles.cardHeader}>
               <div>
                 <h3 className={styles.jobTitle}>Achievements</h3>
+              </div>
+            </div>
+            <h4 className={styles.company}>NPTEL certifications</h4>
+            <div className={styles.certificates}>
+              {certifications.map(cert => (
+                <div key={cert.course}>
+                  <p className={styles.award}>{cert.award} · {cert.date}</p>
+                  <h5>{cert.course}</h5>
+                  <p>{cert.result}</p>
+                  <a href={`https://www.linkedin.com/in/satyam-rawat-1a81b124a/overlay/Certifications/${cert.media}/treasury/?profileId=ACoAAD2b7tABn2zcuqfJdTAr_ZrmcVWxYveG6bM`}
+                    target="_blank" rel="noopener noreferrer" aria-label={`View ${cert.course} certificate on LinkedIn`}>
+                    View certificate ↗
+                  </a>
+                </div>
+              ))}
+            </div>
+            <div className={styles.cardHeader}>
+              <div>
                 <h4 className={styles.company}>Competitive Programming</h4>
               </div>
             </div>

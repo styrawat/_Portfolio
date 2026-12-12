@@ -9,8 +9,13 @@ export default function Hero() {
           <p className={styles.role}>iOS &amp; macOS Engineer</p>
           <h1 className={styles.title}>Satyam Rawat<span>.</span></h1>
           <p className={styles.description}>
-            SDE 1 at 42Gears Mobility Systems. I build system-level features
-            for the SureMDM agent on 10,000+ enterprise endpoints.
+            I’m an SDE 1 at 42Gears Mobility Systems, where I build iOS and macOS
+            features for SureMDM, used on over 10,000 enterprise devices.
+          </p>
+          <p className={styles.description}>
+            I use Swift to track network usage by app, automate software installs
+            and give Mac users temporary admin access. I also build web apps with
+            React, Node.js and MongoDB.
           </p>
           <div className={styles.actions}>
             <a href="#projects">View projects <span aria-hidden="true">↓</span></a>

@@ -36,12 +36,12 @@
 
 .primaryButton {
   background-color: var(--accent-blue); /* Vibrant blue based on reference */
-  color: #081327;
+  color: var(--on-accent);
   border: 1px solid var(--accent-blue);
 }
 
 .primaryButton:hover {
-  background-color: #bbdaff;
+  background-color: var(--accent-hover);
   box-shadow: 0 0 20px rgba(63, 131, 248, 0.4);
 }
 
@@ -86,7 +86,7 @@
 }
 
 .socialLinks a:hover {
-  color: #fff;
+  color: var(--foreground);
 }
 
 .socialLinks svg {

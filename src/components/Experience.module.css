@@ -85,7 +85,7 @@
 .jobTitle {
   font-size: 1.4rem;
   font-weight: 600;
-  color: #fff;
+  color: var(--foreground);
   margin-bottom: 8px;
 }
 
@@ -139,3 +139,46 @@
 }
 
 .achievements a { color: var(--accent-blue); text-decoration: underline; }
+
+.certificates {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 16px;
+  margin: 16px 0 32px;
+}
+.certificates > div {
+  background: var(--glass-bg);
+  padding: 20px;
+  border: 1px solid var(--glass-border);
+  border-radius: 12px;
+  color: var(--text-subtle);
+  line-height: 1.5;
+  display: flex;
+  flex-direction: column;
+}
+.certificates h5 {
+  margin: 10px 0 4px;
+  font-size: 1.15rem;
+  color: var(--foreground);
+}
+.award { font-size: .9rem; font-weight: 600; }
+.award::before {
+  display: inline-block;
+  content: "";
+  width: .75em;
+  height: .75em;
+  margin-right: 8px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #fff3b0, #bf7800);
+}
+.certificates > div + div .award::before {
+  background: linear-gradient(135deg, #f5fbff, #7686a0);
+}
+.certificates a {
+  margin-top: auto;
+  padding-top: 16px;
+  font-weight: 500;
+  color: var(--accent-blue);
+  align-self: flex-start;
+}
+.certificates a:hover { text-decoration: underline; }

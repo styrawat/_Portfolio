@@ -6,9 +6,9 @@
   display: grid;
   align-items: center;
   padding: 112px 6% 72px;
-  background: radial-gradient(ellipse at 56% 44%, #6c301e, transparent 49%),
-              radial-gradient(ellipse at 93% 45%, #16467a, transparent 48%),
-              #080b13;
+  background: radial-gradient(ellipse at 56% 44%, var(--hero-warm), transparent 49%),
+              radial-gradient(ellipse at 93% 45%, var(--hero-cool), transparent 48%),
+              var(--hero-base);
 }
 
 /* Keep the light continuous across the portrait and its backdrop. */
@@ -19,10 +19,10 @@
   z-index: -1;
   pointer-events: none;
   background:
-    linear-gradient(0deg, #080b13 0%, transparent 20%),
-    linear-gradient(90deg, #080b13 3%, #090b13ed 29%, #090b13b0 47%, transparent 66%),
-    radial-gradient(ellipse at 97% 48%, #0065ed55, transparent 32%),
-    radial-gradient(ellipse at 48% 44%, #f45c193d, transparent 34%);
+    linear-gradient(0deg, var(--hero-base) 0%, transparent 20%),
+    linear-gradient(90deg, var(--hero-base) 3%, color-mix(in srgb, var(--hero-base) 95%, transparent) 29%, color-mix(in srgb, var(--hero-base) 78%, transparent) 47%, transparent 66%),
+    radial-gradient(ellipse at 97% 48%, var(--cool-light), transparent 32%),
+    radial-gradient(ellipse at 48% 44%, var(--warm-light), transparent 34%);
 }
 
 .inner {
@@ -60,11 +60,13 @@
 .title span { color: var(--accent-blue); }
 
 .description {
-  max-width: 45ch;
+  max-width: 44ch;
   font-size: clamp(1rem, 1.5vw, 1.25rem);
   line-height: 1.65;
   color: var(--text-subtle);
 }
+
+.description + .description { margin-top: 12px; }
 
 .actions {
   margin-top: 32px;
@@ -80,18 +82,18 @@
   gap: 12px;
   padding: 0 22px;
   min-height: 48px;
-  border: 1px solid #ffffff40;
+  border: 1px solid var(--control-border);
   border-radius: 10px;
   font-weight: 600;
 }
 
 .actions a:first-child {
   background: var(--accent-blue);
-  color: #081327;
+  color: var(--on-accent);
   border-color: transparent;
 }
 
-.actions a:hover { border-color: white; }
+.actions a:hover { border-color: var(--foreground); }
 .actions span { font-size: 1.2em; }
 
 .portrait {
@@ -103,7 +105,7 @@
   width: min(118vw, clamp(108svh, 92vw, 138svh));
   aspect-ratio: 1;
   pointer-events: none;
-  filter: brightness(.88) contrast(1.08);
+  filter: var(--portrait-filter);
   mask-image: linear-gradient(black 78%, transparent);
 }
 
@@ -114,8 +116,8 @@
   .hero::after {
     background:
       linear-gradient(transparent calc(80px + min(52vw, 33svh)),
-        #080b13db calc(112px + min(65vw, 47svh)), #080b13 94%),
-      linear-gradient(90deg, #ef641f29, transparent 50%, #147dff38);
+        color-mix(in srgb, var(--hero-base) 93%, transparent) calc(112px + min(65vw, 47svh)), var(--hero-base) 94%),
+      linear-gradient(90deg, var(--warm-light), transparent 50%, var(--cool-light));
   }
   .inner { margin: 0 auto; text-align: center; }
   .intro { width: 100%; }
