@@ -32,11 +32,11 @@ export default function Navbar() {
         }
       }}>
       <a className={styles.logo} href="#hero" aria-label="Satyam Rawat home" onClick={() => setOpen(false)}>
-        <svg aria-hidden="true" viewBox="0 0 40 32" width="38" height="32"
-          fill="none" stroke="currentColor" strokeWidth="3.2"
-          strokeLinecap="round" strokeLinejoin="round">
-          <path d="M11 8 3 16l8 8M29 8l8 8-8 8" />
-          <path stroke="var(--accent-blue)" d="M23.5 4 16.5 28" />
+        <svg aria-hidden="true" viewBox="0 0 40 32" width="38" height="32">
+          <circle cx="29" cy="8" r="5" fill="var(--accent-blue)" />
+          <path fill="var(--accent-blue)" d="M21 21 27 13 39 29H26Z" />
+          <path fill="currentColor" fillRule="evenodd"
+            d="M1 29 15 5 29 29Z M10 19 15 10 20 19 16 17 14 20 12 17Z" />
         </svg>
       </a>
       <button className={styles.menu} ref={toggle} aria-expanded={open} aria-controls="sections"
