@@ -10,12 +10,9 @@ export default function Hero() {
           <h1 className={styles.title}>Satyam Rawat</h1>
           <p className={styles.description}>
             I’m an SDE 1 at 42Gears Mobility Systems, where I work on SureMDM
-            primarily using Swift.
-          </p>
-          <p className={styles.description}>
-            I’ve also built backend services, full-stack web applications and
-            mobile apps. I enjoy working across the stack, from designing how
-            a system works to making it easy for people to use.
+            primarily using Swift. I’ve also built backend services, full-stack
+            web applications and mobile apps. I enjoy working across the stack,
+            from designing how a system works to making it easy for people to use.
           </p>
           <div className={styles.actions}>
             <a href="#projects">View projects <span aria-hidden="true">↓</span></a>

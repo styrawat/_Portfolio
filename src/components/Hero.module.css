@@ -59,12 +59,11 @@
 
 .description {
   max-width: 44ch;
+  text-wrap: pretty;
   font-size: clamp(1rem, 1.5vw, 1.25rem);
   line-height: 1.65;
   color: var(--text-subtle);
 }
-
-.description + .description { margin-top: 12px; }
 
 .actions {
   margin-top: 32px;
