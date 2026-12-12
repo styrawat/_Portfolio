@@ -182,3 +182,5 @@
   align-self: flex-start;
 }
 .certificates a:hover { text-decoration: underline; }
+
+.cardHeader:last-child { margin-bottom: 0; }

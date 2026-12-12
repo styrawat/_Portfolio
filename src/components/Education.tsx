@@ -6,9 +6,16 @@ const education = [
     title: "Bachelor of Engineering in Computer Science",
     place: "Chandigarh University, Punjab",
     duration: "2022 — 2026",
-    points: [
-      "CGPA: 8.53 / 10",
-    ],
+  },
+  {
+    title: "CBSE Class XII (Senior Secondary)",
+    place: "Saraswati Shishu Mandir, Gorakhpur, Uttar Pradesh",
+    duration: "2021",
+  },
+  {
+    title: "CBSE Class X (Secondary)",
+    place: "Saraswati Shishu Mandir, Gorakhpur, Uttar Pradesh",
+    duration: "2019",
   },
 ];
 
@@ -61,14 +68,6 @@ export default function Education() {
                 </div>
                 <div className={styles.duration}>{e.duration}</div>
               </div>
-              <ul className={styles.achievements}>
-                {e.points.map((p, i) => (
-                  <li key={i}>
-                    <span className={styles.bullet}>▹</span>
-                    {p}
-                  </li>
-                ))}
-              </ul>
             </MagicCard>
           ))}
 
