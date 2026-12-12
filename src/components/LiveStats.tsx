@@ -10,8 +10,8 @@ const MANUAL_STATS = {
 };
 
 async function fetchStats() {
-  let leetcodeData = { totalSolved: 0 };
-  let codeforcesData = { solvedCount: 0, rating: 0 };
+  const leetcodeData = { totalSolved: 0 };
+  const codeforcesData = { solvedCount: 0, rating: 0 };
 
   try {
     // 1. Fetch LeetCode Stats (via GraphQL)
@@ -39,7 +39,7 @@ async function fetchStats() {
       const lcJson = await leetcodeRes.json();
       const acSubmissionNum = lcJson?.data?.matchedUser?.submitStats?.acSubmissionNum;
       if (acSubmissionNum) {
-        const total = acSubmissionNum.find((item: any) => item.difficulty === "All");
+        const total = acSubmissionNum.find((item: { difficulty: string }) => item.difficulty === "All");
         if (total) leetcodeData.totalSolved = total.count;
       }
     }
@@ -54,7 +54,7 @@ async function fetchStats() {
       if (cfJson.status === "OK" && cfJson.result) {
         // Filter unique problems that have verdict "OK" (Accepted)
         const solvedProblems = new Set();
-        cfJson.result.forEach((submission: any) => {
+        cfJson.result.forEach((submission: { verdict: string; problem: { name: string } }) => {
           if (submission.verdict === "OK") {
             solvedProblems.add(submission.problem.name);
           }
@@ -72,14 +72,6 @@ async function fetchStats() {
 export default async function LiveStats() {
   const { leetcodeData, codeforcesData } = await fetchStats();
 
-  // Calculate Grand Total across all platforms
-  const grandTotal = 
-    leetcodeData.totalSolved + 
-    codeforcesData.solvedCount + 
-    MANUAL_STATS.gfg + 
-    MANUAL_STATS.codestudio + 
-    MANUAL_STATS.hackerrank;
-
   return (
     <section id="stats" className={styles.statsSection}>
       <div className={styles.contentWrapper}>
@@ -90,9 +82,9 @@ export default async function LiveStats() {
 
         <div className={styles.statsGrid}>
           {/* Top Row: Grand Total prominently displayed */}
-          <MagicCard className={styles.statsCard} style={{ gridColumn: "span 3", padding: "40px" }}>
+          <MagicCard className={styles.statsCard} style={{ gridColumn: "1 / -1" }}>
              <p className={styles.statLabel} style={{ fontSize: "1.2rem", color: "var(--accent-blue)" }}>Total Problems Solved</p>
-             <h3 className={styles.statValue} style={{ fontSize: "5rem" }}>1050+</h3>
+             <h3 className={styles.statValue} style={{ fontSize: "clamp(3rem, 10vw, 5rem)" }}>1050+</h3>
              <p className={styles.textMuted} style={{ marginTop: "15px", letterSpacing: "1px" }}>
                Solved across LeetCode, CodeForces, GeeksforGeeks, CodeStudio, and HackerRank
              </p>

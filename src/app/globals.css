@@ -7,7 +7,9 @@
   --glass-bg: rgba(255, 255, 255, 0.03);
   --glass-border: rgba(255, 255, 255, 0.08);
   --glass-blur: blur(16px);
-  --accent-blue: #0A66C2;
+  --accent-blue: #94c6ff;
+  --text-subtle: #bec8db;
+  --font-geist-mono: ui-monospace;
   --accent-purple: #8A2BE2;
 }
 
@@ -16,7 +18,7 @@ body {
   max-width: 100vw;
   overflow-x: hidden;
   background-color: var(--background);
-  background-image: radial-gradient(circle at 50% 0%, #1a1a2e 0%, #000000 70%);
+  background-image: radial-gradient(circle at 50% 0%, #111829 0%, #000000 70%);
   background-attachment: fixed;
   color: var(--foreground);
   font-family: var(--font-outfit), sans-serif;
@@ -147,4 +149,11 @@ a {
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
+}
+
+:focus-visible { outline: 2px solid var(--accent-blue); outline-offset: 4px; }
+
+@media (prefers-reduced-motion: reduce) {
+  html, body { scroll-behavior: auto; }
+  .animate-fade-in { animation: none; }
 }

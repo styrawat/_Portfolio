@@ -1,6 +1,5 @@
 .projectsSection {
-  padding: 100px 5%;
-  min-height: 80vh;
+  padding: clamp(80px, 7vw, 110px) 6% 40px;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -29,7 +28,7 @@
 
 .projectsGrid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
   gap: 20px;
 }
 

@@ -1,6 +1,5 @@
 .aboutSection {
-  padding: 100px 5%;
-  min-height: 80vh;
+  padding: clamp(80px, 7vw, 110px) 6% 40px;
   display: flex;
   justify-content: center;
   align-items: center;

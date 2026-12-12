@@ -1,6 +1,5 @@
 .experienceSection {
-  padding: 100px 5%;
-  min-height: 80vh;
+  padding: clamp(80px, 7vw, 110px) 6% 40px;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -131,4 +130,10 @@
   .cardHeader {
     flex-direction: column;
   }
+}
+
+@media (max-width: 600px) {
+  .timeline::before, .experienceCard::before { display: none; }
+  .experienceCard { margin: 0; padding: 20px; overflow-wrap: anywhere; }
+  .experienceCard:hover { transform: none; }
 }

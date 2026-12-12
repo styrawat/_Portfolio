@@ -38,13 +38,13 @@ export const metadata: Metadata = {
     siteName: "Satyam Kumar Rawat",
     title: siteTitle,
     description: siteDescription,
-    images: [{ url: "/satyam.jpeg", alt: "Satyam Kumar Rawat" }],
+    images: [{ url: "/Photo.png", alt: "Satyam Kumar Rawat" }],
   },
   twitter: {
     card: "summary_large_image",
     title: siteTitle,
     description: siteDescription,
-    images: ["/satyam.jpeg"],
+    images: ["/Photo.png"],
   },
 };
 

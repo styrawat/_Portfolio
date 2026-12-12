@@ -1,20 +1,34 @@
-import Link from "next/link";
+"use client";
+
+import { useRef, useState } from "react";
 import styles from "./Navbar.module.css";
 
+const sections = ["About", "Skills", "Stats", "Experience", "Projects", "Education", "Contact"];
+
 export default function Navbar() {
+  const [open, setOpen] = useState(false);
+  const toggle = useRef<HTMLButtonElement>(null);
+
   return (
-    <nav className={styles.navbar}>
-      <div className={styles.logo}>
-        <Link href="#hero"></Link>
-      </div>
-      <div className={styles.navLinks}>
-        <Link href="#about">ABOUT</Link>
-        <Link href="#skills">SKILLS</Link>
-        <Link href="#stats">STATS</Link>
-        <Link href="#experience">EXPERIENCE</Link>
-        <Link href="#projects">PROJECTS</Link>
-        <Link href="#education">EDUCATION</Link>
-        <Link href="#contact">CONTACT</Link>
+    <nav className={styles.navbar} aria-label="Main"
+      onBlur={event => {
+        if (!event.currentTarget.contains(event.relatedTarget)) setOpen(false);
+      }}
+      onKeyDown={event => {
+        if (open && event.key === "Escape") {
+          setOpen(false);
+          toggle.current?.focus();
+        }
+      }}>
+      <a className={styles.logo} href="#hero" aria-label="Satyam Rawat home" onClick={() => setOpen(false)}>
+        SR<span>.</span>
+      </a>
+      <button ref={toggle} aria-expanded={open} aria-controls="sections"
+        onClick={() => setOpen(!open)}>{open ? "Close ×" : "Menu ☰"}</button>
+      <div id="sections" className={styles.links} data-open={open}>
+        {sections.map(label => (
+          <a key={label} href={`#${label.toLowerCase()}`} onClick={() => setOpen(false)}>{label}</a>
+        ))}
       </div>
     </nav>
   );

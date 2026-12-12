@@ -1,5 +1,5 @@
 .contactSection {
-  padding: 100px 5%;
+  padding: clamp(80px, 7vw, 110px) 6% 40px;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
@@ -138,4 +138,11 @@
 .socialLinks span {
   font-size: 0.75rem;
   letter-spacing: 1px;
+}
+
+.buttonsContainer { flex-wrap: wrap; justify-content: center; }
+@media (max-width: 520px) {
+  .line { display: none; }
+  .buttonsContainer { flex-direction: column; }
+  .button { justify-content: center; }
 }
