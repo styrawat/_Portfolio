@@ -6,16 +6,16 @@ export default function Hero() {
     <section id="hero" className={styles.hero}>
       <div className={styles.inner}>
         <div className={`${styles.intro} animate-fade-in`}>
-          <p className={styles.role}>iOS &amp; macOS Engineer</p>
+          <p className={styles.role}>Software Engineer</p>
           <h1 className={styles.title}>Satyam Rawat</h1>
           <p className={styles.description}>
-            I’m an SDE 1 at 42Gears Mobility Systems, where I build iOS and macOS
-            features for SureMDM, used on over 10,000 enterprise devices.
+            I’m an SDE 1 at 42Gears Mobility Systems. I build features for
+            SureMDM, which helps IT teams manage over 10,000 enterprise devices.
           </p>
           <p className={styles.description}>
-            I use Swift to track network usage by app, automate software installs
-            and give Mac users temporary admin access. I also build web apps with
-            React, Node.js and MongoDB.
+            My work ranges from automating software installs in Swift to building
+            REST APIs with Node.js and MongoDB. I also use React to build web
+            interfaces and Flutter to develop mobile apps.
           </p>
           <div className={styles.actions}>
             <a href="#projects">View projects <span aria-hidden="true">↓</span></a>

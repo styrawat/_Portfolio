@@ -8,9 +8,9 @@ const outfit = Outfit({
 });
 
 const siteUrl = "https://www.satyamrawat.in";
-const siteTitle = "Satyam Kumar Rawat | SDE 1 at 42Gears (iOS & macOS)";
+const siteTitle = "Satyam Kumar Rawat | Software Engineer at 42Gears";
 const siteDescription =
-  "Satyam Kumar Rawat is an SDE 1 (Software Development Engineer) at 42Gears Mobility Systems, building system-level iOS & macOS features for the SureMDM agent on 10,000+ endpoints: Network Extension, JIT privilege elevation, XPC/LaunchDaemon, Swift Concurrency and Core Data. 1050+ DSA problems solved, 5-Star C++ on HackerRank.";
+  "Satyam Kumar Rawat is a software engineer at 42Gears Mobility Systems. Explore his work in enterprise device management, backend APIs, full-stack web development and mobile apps.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
