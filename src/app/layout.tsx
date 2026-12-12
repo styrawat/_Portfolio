@@ -7,9 +7,45 @@ const outfit = Outfit({
   subsets: ["latin"],
 });
 
+const siteUrl = "https://www.satyamrawat.in";
+const siteTitle = "Satyam Kumar Rawat | Software Engineer at 42Gears (iOS & macOS)";
+const siteDescription =
+  "Satyam Kumar Rawat is a Software Engineer (Member of Technical Staff) at 42Gears Mobility Systems, building system-level iOS & macOS features for the SureMDM agent on 10,000+ endpoints: Network Extension, JIT privilege elevation, XPC/LaunchDaemon, Swift Concurrency and Core Data. 1050+ DSA problems solved, 5-Star C++ on HackerRank.";
+
 export const metadata: Metadata = {
-  title: "Satyam Kumar Rawat | Portfolio",
-  description: "Satyam Kumar Rawat's professional portfolio.",
+  metadataBase: new URL(siteUrl),
+  title: siteTitle,
+  description: siteDescription,
+  authors: [{ name: "Satyam Kumar Rawat", url: siteUrl }],
+  keywords: [
+    "Satyam Kumar Rawat",
+    "Satyam Rawat",
+    "Software Engineer",
+    "iOS Developer",
+    "macOS Developer",
+    "Swift",
+    "42Gears",
+    "SureMDM",
+    "Network Extension",
+    "React",
+    "Node.js",
+    "Portfolio",
+  ],
+  alternates: { canonical: siteUrl },
+  openGraph: {
+    type: "profile",
+    url: siteUrl,
+    siteName: "Satyam Kumar Rawat",
+    title: siteTitle,
+    description: siteDescription,
+    images: [{ url: "/satyam.jpeg", alt: "Satyam Kumar Rawat" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: siteTitle,
+    description: siteDescription,
+    images: ["/satyam.jpeg"],
+  },
 };
 
 export default function RootLayout({

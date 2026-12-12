@@ -92,7 +92,7 @@ export default async function LiveStats() {
           {/* Top Row: Grand Total prominently displayed */}
           <MagicCard className={styles.statsCard} style={{ gridColumn: "span 3", padding: "40px" }}>
              <p className={styles.statLabel} style={{ fontSize: "1.2rem", color: "var(--accent-blue)" }}>Total Problems Solved</p>
-             <h3 className={styles.statValue} style={{ fontSize: "5rem" }}>1000+</h3>
+             <h3 className={styles.statValue} style={{ fontSize: "5rem" }}>1050+</h3>
              <p className={styles.textMuted} style={{ marginTop: "15px", letterSpacing: "1px" }}>
                Solved across LeetCode, CodeForces, GeeksforGeeks, CodeStudio, and HackerRank
              </p>

@@ -1,5 +1,4 @@
 import styles from "./Contact.module.css";
-import Image from "next/image";
 
 export default function Contact() {
   return (
@@ -33,7 +32,7 @@ export default function Contact() {
           </svg>
           Say Hello
         </a>
-        <a href="https://drive.google.com/file/d/1FRUdzyUkgZu3CvP2t7-g9FTw5mNIG8rJ/view?usp=sharing" target="_blank" rel="noopener noreferrer" className={`${styles.button} ${styles.secondaryButton}`}>
+        <a href="/Satyam_Kumar_Rawat_Resume.pdf" target="_blank" rel="noopener noreferrer" className={`${styles.button} ${styles.secondaryButton}`}>
           <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="feather feather-download">
             <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
             <polyline points="7 10 12 15 17 10"></polyline>

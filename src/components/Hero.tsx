@@ -13,7 +13,7 @@ export default function Hero() {
       {/* Full-screen Background Portrait Overlay */}
       <div className={`${styles.imageWrapper} animate-fade-in`}>
          <div className={styles.placeholderImage}>
-           <Image src="/satyam.jpeg" alt="Satyam" layout="fill" objectFit="cover" objectPosition="center top" />
+           <Image src="/satyam.jpeg" alt="Satyam Kumar Rawat" layout="fill" objectFit="cover" objectPosition="center top" />
          </div>
       </div>
 
@@ -23,8 +23,8 @@ export default function Hero() {
           Satyam Rawat
         </h1>
         <p className={`${styles.description} animate-fade-in`} style={{ animationDelay: '0.4s' }}>
-          Architecting robust, scalable web applications <br />
-          and transforming complex ideas into elegant solutions.
+          Software Engineer at 42Gears Mobility Systems (iOS &amp; macOS). <br />
+          Building system-level features for the SureMDM agent on 10,000+ enterprise endpoints.
         </p>
       </div>
 
