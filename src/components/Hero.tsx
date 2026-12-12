@@ -9,8 +9,8 @@ export default function Hero() {
           <p className={styles.role}>Software Engineer</p>
           <h1 className={styles.title}>Satyam Rawat</h1>
           <p className={styles.description}>
-            I’m an SDE 1 at 42Gears Mobility Systems, where I work on SureMDM,
-            a platform that helps IT teams manage over 10,000 enterprise devices.
+            I’m an SDE 1 at 42Gears Mobility Systems, where I work on SureMDM
+            primarily using Swift.
           </p>
           <p className={styles.description}>
             I’ve also built backend services, full-stack web applications and
