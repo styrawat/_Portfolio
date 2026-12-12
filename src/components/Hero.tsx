@@ -7,7 +7,7 @@ export default function Hero() {
       <div className={styles.inner}>
         <div className={`${styles.intro} animate-fade-in`}>
           <p className={styles.role}>iOS &amp; macOS Engineer</p>
-          <h1 className={styles.title}>Satyam Rawat<span>.</span></h1>
+          <h1 className={styles.title}>Satyam Rawat</h1>
           <p className={styles.description}>
             I’m an SDE 1 at 42Gears Mobility Systems, where I build iOS and macOS
             features for SureMDM, used on over 10,000 enterprise devices.
