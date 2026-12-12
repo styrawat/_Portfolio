@@ -80,41 +80,31 @@
 
 .portrait {
   position: relative;
-  width: min(100%, 432px);
+  width: min(100%, 480px);
   aspect-ratio: 4 / 5;
   justify-self: end;
-  border-radius: 50% 50% 24px 24px / 40% 40% 24px 24px;
-  box-shadow: 0 24px 56px #0005;
-}
-
-.portrait::before {
-  content: "";
-  position: absolute;
-  inset: -12px -12px 12px 12px;
-  border: 1px solid #94c6ff80;
-  border-radius: inherit;
+  mask-image: linear-gradient(black 68%, transparent 100%);
 }
 
 .portrait img {
   object-fit: cover;
-  border-radius: inherit;
+  object-position: 73% top;
 }
 
 @media (max-width: 720px) {
-  .hero { padding: 100px 6% 52px; }
+  .hero { padding: 84px 6% 52px; }
   .inner {
     grid-template-columns: 100%;
-    gap: 32px;
+    gap: 12px;
     text-align: center;
   }
   .portrait {
     grid-row: 1;
-    width: min(64vw, 290px);
+    width: min(80vw, 320px);
     aspect-ratio: 1;
     justify-self: center;
-    border-radius: 50%;
   }
-  .portrait::before { inset: -6px -6px 6px 6px; }
+  .portrait img { object-fit: contain; transform: translateX(-5%); }
   .role, .actions { justify-content: center; }
   .role { font-size: .75rem; }
   .role::before { display: none; }

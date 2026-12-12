@@ -20,8 +20,8 @@ export default function Hero() {
           </div>
         </div>
         <div className={styles.portrait}>
-          <Image src="/Photo.png" alt="Satyam Kumar Rawat" fill preload
-            sizes="(max-width: 720px) 64vw, (max-width: 1200px) 36vw, 432px" />
+          <Image src="/portrait.png" alt="Satyam Kumar Rawat" fill preload
+            sizes="(max-width: 720px) 80vw, (max-width: 1360px) 46vw, 600px" />
         </div>
       </div>
     </section>
