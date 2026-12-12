@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Outfit } from "next/font/google";
+import { siteUrl, siteName, description as siteDescription, profile } from "./site";
 import "./globals.css";
 
 const outfit = Outfit({
@@ -7,14 +8,12 @@ const outfit = Outfit({
   subsets: ["latin"],
 });
 
-const siteUrl = "https://www.satyamrawat.in";
-const siteTitle = "Satyam Kumar Rawat | Software Engineer at 42Gears";
-const siteDescription =
-  "Satyam Kumar Rawat is a software engineer at 42Gears Mobility Systems. Explore his work in enterprise device management, backend APIs, full-stack web development and mobile apps.";
+const siteTitle = siteName + " | Software Engineer at 42Gears";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: siteTitle,
+  verification: { google: "2A7dcPWN2r3kKcEbb1DHXdxBkC0Jaj4YaES7Wl-TxlE" },
   description: siteDescription,
   authors: [{ name: "Satyam Kumar Rawat", url: siteUrl }],
   keywords: [
@@ -35,7 +34,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "profile",
     url: siteUrl,
-    siteName: "Satyam Kumar Rawat",
+    siteName,
     title: siteTitle,
     description: siteDescription,
     images: [{ url: "/Photo.png", alt: "Satyam Kumar Rawat" }],
@@ -56,6 +55,7 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(profile) }} />
         <script dangerouslySetInnerHTML={{ __html: `
           try {
             if (localStorage.getItem("theme") === "light") {
