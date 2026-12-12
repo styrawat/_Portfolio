@@ -13,6 +13,7 @@ export default function Navbar() {
         <Link href="#stats">STATS</Link>
         <Link href="#experience">EXPERIENCE</Link>
         <Link href="#projects">PROJECTS</Link>
+        <Link href="#education">EDUCATION</Link>
         <Link href="#contact">CONTACT</Link>
       </div>
     </nav>

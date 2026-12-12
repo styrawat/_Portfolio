@@ -23,7 +23,7 @@ export default function Hero() {
           Satyam Rawat
         </h1>
         <p className={`${styles.description} animate-fade-in`} style={{ animationDelay: '0.4s' }}>
-          Software Engineer at 42Gears Mobility Systems (iOS &amp; macOS). <br />
+          SDE 1 at 42Gears Mobility Systems (iOS &amp; macOS). <br />
           Building system-level features for the SureMDM agent on 10,000+ enterprise endpoints.
         </p>
       </div>

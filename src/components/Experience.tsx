@@ -3,7 +3,7 @@ import MagicCard from "./MagicCard";
 
 const roles = [
   {
-    title: "Member of Technical Staff (Software Engineer)",
+    title: "SDE 1 (Software Development Engineer)",
     company: "42Gears Mobility Systems — Apple Development Team",
     duration: "Jul 2026 — Present",
     points: [

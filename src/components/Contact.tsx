@@ -23,6 +23,7 @@ export default function Contact() {
         role, or just want to talk about the latest in technology—my inbox is
         always open.
       </p>
+      <p className={styles.description}>📍 Bengaluru, India · Open to relocation / remote</p>
 
       <div className={styles.buttonsContainer}>
         <a href="mailto:satyamrawat636@gmail.com" className={`${styles.button} ${styles.primaryButton}`}>

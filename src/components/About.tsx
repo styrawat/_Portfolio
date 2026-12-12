@@ -13,7 +13,7 @@ export default function About() {
         <div className={styles.summaryGrid}>
           <div className={styles.textContent}>
             <p className={styles.paragraph}>
-              Hello! I&#39;m Satyam, a Software Engineer (Member of Technical Staff) at 42Gears Mobility Systems
+              Hello! I&#39;m Satyam, an SDE 1 (Software Development Engineer) at 42Gears Mobility Systems
               with 1 year of professional experience, including a 6-month internship. I build system-level features
               for the SureMDM enterprise device-management agent for iOS and macOS, which runs on 10,000+ endpoints:
               Network Extension telemetry and filtering, Just-In-Time (JIT) privilege elevation, XPC and LaunchDaemon
