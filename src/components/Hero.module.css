@@ -1,20 +1,36 @@
 .hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
   min-height: 100svh;
   display: grid;
   align-items: center;
   padding: 112px 6% 72px;
-  background: radial-gradient(ellipse at 80% 48%, #26334b, transparent 52%),
-              linear-gradient(#080b13 65%, transparent);
+  background: radial-gradient(ellipse at 56% 44%, #6c301e, transparent 49%),
+              radial-gradient(ellipse at 93% 45%, #16467a, transparent 48%),
+              #080b13;
+}
+
+/* Keep the light continuous across the portrait and its backdrop. */
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    linear-gradient(0deg, #080b13 0%, transparent 20%),
+    linear-gradient(90deg, #080b13 3%, #090b13ed 29%, #090b13b0 47%, transparent 66%),
+    radial-gradient(ellipse at 97% 48%, #0065ed55, transparent 32%),
+    radial-gradient(ellipse at 48% 44%, #f45c193d, transparent 34%);
 }
 
 .inner {
   width: min(100%, 1200px);
   margin: auto;
-  display: grid;
-  grid-template-columns: 56% 41%;
-  justify-content: space-between;
-  align-items: center;
 }
+
+.intro { width: 56%; }
 
 .role {
   display: flex;
@@ -79,32 +95,34 @@
 .actions span { font-size: 1.2em; }
 
 .portrait {
-  position: relative;
-  width: min(100%, 480px);
-  aspect-ratio: 4 / 5;
-  justify-self: end;
-  mask-image: linear-gradient(black 68%, transparent 100%);
-}
-
-.portrait img {
-  object-fit: cover;
-  object-position: 73% top;
+  position: absolute;
+  z-index: -2;
+  top: 64px;
+  left: min(74%, 50% + 330px);
+  transform: translateX(-52%);
+  width: min(118vw, clamp(108svh, 92vw, 138svh));
+  aspect-ratio: 1;
+  pointer-events: none;
+  filter: brightness(.88) contrast(1.08);
+  mask-image: linear-gradient(black 78%, transparent);
 }
 
 @media (max-width: 720px) {
-  .hero { padding: 84px 6% 52px; }
-  .inner {
-    grid-template-columns: 100%;
-    gap: 12px;
-    text-align: center;
+  .hero {
+    padding: calc(72px + min(65vw, 47svh)) 6% 44px;
   }
+  .hero::after {
+    background:
+      linear-gradient(transparent calc(80px + min(52vw, 33svh)),
+        #080b13db calc(112px + min(65vw, 47svh)), #080b13 94%),
+      linear-gradient(90deg, #ef641f29, transparent 50%, #147dff38);
+  }
+  .inner { margin: 0 auto; text-align: center; }
+  .intro { width: 100%; }
   .portrait {
-    grid-row: 1;
-    width: min(80vw, 320px);
-    aspect-ratio: 1;
-    justify-self: center;
+    left: 50%;
+    width: min(180vw, 110svh);
   }
-  .portrait img { object-fit: contain; transform: translateX(-5%); }
   .role, .actions { justify-content: center; }
   .role { font-size: .75rem; }
   .role::before { display: none; }

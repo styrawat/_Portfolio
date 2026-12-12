@@ -5,7 +5,7 @@ export default function Hero() {
   return (
     <section id="hero" className={styles.hero}>
       <div className={styles.inner}>
-        <div className="animate-fade-in">
+        <div className={`${styles.intro} animate-fade-in`}>
           <p className={styles.role}>iOS &amp; macOS Engineer</p>
           <h1 className={styles.title}>Satyam Rawat<span>.</span></h1>
           <p className={styles.description}>
@@ -21,7 +21,7 @@ export default function Hero() {
         </div>
         <div className={styles.portrait}>
           <Image src="/portrait.png" alt="Satyam Kumar Rawat" fill preload
-            sizes="(max-width: 720px) 80vw, (max-width: 1360px) 46vw, 600px" />
+            sizes="(max-width: 720px) 180vw, 118vw" />
         </div>
       </div>
     </section>
