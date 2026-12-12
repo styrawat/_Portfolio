@@ -44,8 +44,6 @@ const achievements = [
   },
   {
     text: "5-Star (Gold) rating in C++ on HackerRank.",
-    link: "https://www.hackerrank.com/profile/styrawat",
-    label: "HackerRank",
   },
 ];
 
@@ -100,10 +98,14 @@ export default function Education() {
               {achievements.map((a, i) => (
                 <li key={i}>
                   <span className={styles.bullet}>▹</span>
-                  <span>{a.text}{" "}
-                  <a href={a.link} target="_blank" rel="noopener noreferrer">
-                    ({a.label})
-                  </a></span>
+                  <span>
+                    {a.text}
+                    {a.link && (
+                      <a href={a.link} target="_blank" rel="noopener noreferrer">
+                        {" "}({a.label})
+                      </a>
+                    )}
+                  </span>
                 </li>
               ))}
             </ul>
