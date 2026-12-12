@@ -102,6 +102,7 @@
 
 .buttonsContainer { flex-wrap: wrap; justify-content: center; }
 @media (max-width: 520px) {
+  .socialLinks { display: grid; grid-template-columns: repeat(2, 1fr); }
   .buttonsContainer { flex-direction: column; }
   .button { justify-content: center; }
 }
