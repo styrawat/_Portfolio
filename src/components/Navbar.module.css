@@ -5,7 +5,8 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 0 max(6%, (100% - 1200px) / 2);
+  --gutter: clamp(14px, 3.5vw, 72px);
+  padding: 0 var(--gutter);
   background: var(--nav-bg);
   backdrop-filter: blur(16px);
   border-bottom: 1px solid var(--glass-border);
@@ -13,14 +14,17 @@
 }
 .logo {
   margin-right: auto;
-  font-size: 1.75rem;
-  font-weight: 800;
-  letter-spacing: -.06em;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 8px;
 }
-.logo span, .links a:hover { color: var(--accent-blue); }
+.links a { display: flex; align-items: center; min-height: 44px; }
+.logo:hover, .links a:hover { color: var(--accent-blue); }
 .links {
   display: flex;
-  gap: 2.3vw;
+  gap: clamp(18px, 2.3vw, 36px);
   color: var(--foreground);
   font-weight: 500;
 }
@@ -43,7 +47,7 @@
     background: var(--menu-bg);
     max-height: calc(100dvh - 72px);
     overflow-y: auto;
-    padding: 10px 6%;
+    padding: 10px var(--gutter);
     box-shadow: 0 16px 32px #0006;
   }
   .links[data-open="true"] { display: grid; gap: 0; }
