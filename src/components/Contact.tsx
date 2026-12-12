@@ -3,27 +3,11 @@ import styles from "./Contact.module.css";
 export default function Contact() {
   return (
     <section id="contact" className={styles.contactSection}>
-      {/* Icon illustration mimicking the provided "Owl" design style */}
-      <div className={styles.iconContainer}>
-        {/* Placeholder for an artistic icon or illustration */}
-        <div className={styles.glowOrb}></div>
-        <div className={styles.iconGraphic}>
-          <span>🦉</span> 
-        </div>
-      </div>
-
-      <div className={styles.header}>
-        <div className={styles.line}></div>
-      </div>
-
       <h2 className="heading-lg">Get In Touch</h2>
       
       <p className={styles.description}>
-        Whether you have a question about my projects, want to discuss an open
-        role, or just want to talk about the latest in technology—my inbox is
-        always open.
+        Based in Bengaluru, India. I’m open to iOS, backend and full-stack engineering roles, including remote work and relocation.
       </p>
-      <p className={styles.description}>📍 Bengaluru, India · Open to relocation / remote</p>
 
       <div className={styles.buttonsContainer}>
         <a href="mailto:satyamrawat636@gmail.com" className={`${styles.button} ${styles.primaryButton}`}>
@@ -67,13 +51,6 @@ export default function Contact() {
               <polyline points="8 6 2 12 8 18"></polyline>
             </svg>
             <span>LeetCode</span>
-          </a>
-          <a href="https://codolio.com/profile/styrawat" target="_blank" rel="noopener noreferrer">
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-              <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
-              <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
-            </svg>
-            <span>Codolio</span>
           </a>
         </div>
       </div>

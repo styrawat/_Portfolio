@@ -3,24 +3,16 @@ import MagicCard from "./MagicCard";
 
 const skillCategories = [
   {
-    title: "Languages",
-    skills: ["C++", "Java", "JavaScript", "Swift", "Dart", "Shell scripting", "SQL"],
+    title: "Apple platforms",
+    skills: ["Swift, SwiftUI, UIKit", "Swift Concurrency, GCD", "Core Data, XCTest", "Network Extension, XPC"],
   },
   {
-    title: "Core CS",
-    skills: ["Data Structures & Algorithms", "OOP", "Operating Systems", "DBMS", "Computer Networks", "Concurrency & Multithreading"],
+    title: "Web & cross-platform",
+    skills: ["JavaScript, React", "Node.js, Express.js", "MongoDB, Firebase", "Dart, Flutter"],
   },
   {
-    title: "Systems & Mobile",
-    skills: ["iOS", "macOS", "SwiftUI", "UIKit", "Core Data", "Network Extension", "XPC / IPC", "LaunchDaemon", "Swift Concurrency (async/await, actors)", "GCD", "Flutter"],
-  },
-  {
-    title: "Backend & Web",
-    skills: ["Node.js", "Express.js", "React", "REST APIs", "JSON", "JWT Authentication", "MongoDB", "Firebase"],
-  },
-  {
-    title: "Tools & Practices",
-    skills: ["Git", "GitHub", "Xcode", "VS Code", "Postman", "Jira", "Agile/Scrum", "Code Reviews", "XCTest", "Linux/macOS Terminal"],
+    title: "Languages & tools",
+    skills: ["C++, Java, SQL", "Shell scripting", "Xcode, Git, Postman", "Linux, macOS"],
   },
 ];
 

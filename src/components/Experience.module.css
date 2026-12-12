@@ -6,7 +6,7 @@
 }
 
 .contentWrapper {
-  max-width: 800px; /* slightly narrower for focus */
+  max-width: 1000px;
   width: 100%;
 }
 
@@ -137,3 +137,5 @@
   .experienceCard { margin: 0; padding: 20px; overflow-wrap: anywhere; }
   .experienceCard:hover { transform: none; }
 }
+
+.achievements a { color: var(--accent-blue); text-decoration: underline; }

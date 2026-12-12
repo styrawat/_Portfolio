@@ -28,7 +28,7 @@
 
 .projectsGrid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
   gap: 20px;
 }
 
@@ -60,21 +60,6 @@
   stroke: var(--accent-blue);
 }
 
-.links a {
-  padding: 10px;
-}
-
-.links svg {
-  width: 20px;
-  height: 20px;
-  stroke: var(--text-subtle);
-  transition: stroke 0.3s ease;
-}
-
-.links a:hover svg {
-  stroke: var(--accent-blue);
-}
-
 .projectTitle {
   font-size: 1.35rem;
   margin-bottom: 15px;
@@ -82,10 +67,6 @@
   transition: color 0.3s ease;
   position: relative;
   z-index: 1;
-}
-
-.projectTitle a:hover {
-  color: var(--accent-blue);
 }
 
 .projectDescription {
@@ -112,5 +93,5 @@
 .techList li {
   font-family: var(--font-geist-mono), monospace;
   font-size: 0.8rem;
-  color: rgba(255, 255, 255, 0.5);
+  color: var(--accent-blue);
 }

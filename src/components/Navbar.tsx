@@ -3,7 +3,7 @@
 import { useRef, useState } from "react";
 import styles from "./Navbar.module.css";
 
-const sections = ["About", "Skills", "Stats", "Experience", "Projects", "Education", "Contact"];
+const sections = ["Experience", "Projects", "Skills", "Education", "Contact"];
 
 export default function Navbar() {
   const [open, setOpen] = useState(false);

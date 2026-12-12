@@ -8,26 +8,13 @@ const education = [
     duration: "2022 — 2026",
     points: [
       "CGPA: 8.53 / 10",
-      "Core coursework: Data Structures & Algorithms, OOP, Operating Systems, DBMS, Computer Networks",
     ],
-  },
-  {
-    title: "CBSE Class XII (Senior Secondary)",
-    place: "Saraswati Shishu Mandir, Gorakhpur",
-    duration: "2021",
-    points: ["Aggregate: 90.3%"],
-  },
-  {
-    title: "CBSE Class X (Secondary)",
-    place: "Saraswati Shishu Mandir, Gorakhpur",
-    duration: "2019",
-    points: ["Aggregate: 88.4%"],
   },
 ];
 
 const achievements = [
   {
-    text: "Solved 1050+ DSA problems across LeetCode, GeeksforGeeks, CodeStudio and Codeforces (Graphs, Dynamic Programming, Trees, Recursion, Sliding Window).",
+    text: "Solved 1,050+ algorithm problems across LeetCode, GeeksforGeeks, CodeStudio and Codeforces.",
     link: "https://leetcode.com/u/styrawat/",
     label: "LeetCode",
   },
@@ -79,10 +66,10 @@ export default function Education() {
               {achievements.map((a, i) => (
                 <li key={i}>
                   <span className={styles.bullet}>▹</span>
-                  {a.text}{" "}
+                  <span>{a.text}{" "}
                   <a href={a.link} target="_blank" rel="noopener noreferrer">
                     ({a.label})
-                  </a>
+                  </a></span>
                 </li>
               ))}
             </ul>
